@@ -15,9 +15,9 @@ parrot(hiss): key(space)
 deck(pedal_middle): tracking.control_toggle()
 deck(pedal_left:repeat): user.mouse_scroll_down(0.08)
 deck(pedal_right:repeat): user.mouse_scroll_up(0.08)
-// deck(pedal_middle):
-	// user.microphone_toggle()
-	// key("ctrl-shift-m")
+# deck(pedal_middle):
+	# user.microphone_toggle()
+	# key("ctrl-shift-m")
 
 map: key(m)
 stop: tracking.control_toggle()

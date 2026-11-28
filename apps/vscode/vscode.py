@@ -29,6 +29,10 @@ and app.name: Code
 os: linux
 and app.name: code
 os: linux
+and app.name: com.microsoft.VSCode
+os: linux
+and app.name: com.microsoft.VSCodeInsiders
+os: linux
 and app.name: code-oss
 os: linux
 and app.name: code-insiders
@@ -357,8 +361,9 @@ class UserActions:
             else:
                 actions.key(f"alt-{number}")
         else:
+            # openEditorAtIndex takes a zero-based index
             actions.user.vscode_with_plugin(
-                "workbench.action.openEditorAtIndex", number
+                "workbench.action.openEditorAtIndex", number - 1
             )
 
     def tab_final():

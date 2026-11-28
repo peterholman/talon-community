@@ -4,7 +4,7 @@ settings():
 
     # Uncomment to set the speech timeout. This is the amount of time after you stop
     # speaking until Talon starts processing the spoken audio. Default is 0.3s.
-     speech.timeout = 0.3
+     speech.timeout = 0.1
 
     # Uncomment to enable dark mode for talon help menus
      imgui.dark_mode = true
@@ -107,7 +107,7 @@ settings():
     # -width windows are resized to stay full-height/width.
     # user.window_snap_screen = "size aware"
 
-    # Mode enabled on Talon launch (command by default; dictation or sleep are other options)
+    # Mode enabled on Talon launch (command by default; dictation, mixed or sleep are other options)
     # user.initial_mode = "sleep"
 
     # Puts Talon into sleep mode if no commands are spoken for a defined period of time.
